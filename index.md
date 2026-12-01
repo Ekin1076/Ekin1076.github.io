@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/Ekin1076) · [LinkedIn](https://www.linkedin.com/in/ekin-sağnak) · eknsgnk82@gmail.com
+📫 [GitHub](https://github.com/Ekin1076) · [LinkedIn](https://www.linkedin.com/in/ekin-sağnak-440641318/) · eknsgnk82@gmail.com
 
 ---
 
