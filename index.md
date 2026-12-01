@@ -52,4 +52,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+Throughout this course, I gained a better understanding of data structures and algorithms in C++. I learned how different structures work, how to implement them, and how to analyze their efficiency. Although some topics were challenging at first, each lab helped me improve my programming skills. My favorite lab was Lab 7 – Stacks & Queues. I enjoyed learning how these structures work and implementing them using both arrays and linked lists. Understanding how different operations affect the structure helped me improve my programming and logical thinking skills.
