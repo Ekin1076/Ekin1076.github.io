@@ -1,5 +1,5 @@
 ---
-title: YOUR NAME
+title: EKİN SAĞNAK
 ---
 
 # Hi, I'm EKİN SAĞNAK 👋
